@@ -6,7 +6,7 @@
 ## Clone the Repository
 
 ```bash
-git clone <>
+git clone https://github.com/kanishkachand/file-uploader-app.git
 cd file-uploader-app
 ```
 
